@@ -1,0 +1,16 @@
+menu "Baseline Info"
+
+    config BASELINE_FW_VERSION
+        string "Firmware version"
+        default "0.1.0"
+        help
+            Versao do firmware exibida no boot.
+
+    config BASELINE_VERBOSE
+        bool "Print detailed memory information"
+        default y
+        help
+            Quando habilitada, imprime tambem heap minimo,
+            RAM interna livre e PSRAM livre.
+
+endmenu
