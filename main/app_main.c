@@ -1,8 +1,6 @@
-#include "esp_log.h"
-
-static const char *TAG = "app_main";
+#include "baseline_info.h"
 
 void app_main(void)
 {
-    ESP_LOGI(TAG, "Baseline iniciado");
+    baseline_info_print();
 }
